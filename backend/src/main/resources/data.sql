@@ -1,0 +1,20 @@
+INSERT INTO grocery_list (name) VALUES ('Billa');
+INSERT INTO grocery_list (name) VALUES ('Spar');
+INSERT INTO grocery_list (name) VALUES ('Hofer');
+
+INSERT INTO grocery_item (name, amount, collected, list_id) VALUES ('Apfel', 6, false, 1);
+INSERT INTO grocery_item (name, amount, collected, list_id) VALUES ('Weckerl', 3, false, 1);
+INSERT INTO grocery_item (name, amount, collected, list_id) VALUES ('Milch', 2, false, 1);
+INSERT INTO grocery_item (name, amount, collected, list_id) VALUES ('Joghurt', 2, false, 1);
+INSERT INTO grocery_item (name, amount, collected, list_id) VALUES ('Karotten', 4, false, 1);
+INSERT INTO grocery_item (name, amount, collected, list_id) VALUES ('Zucchini', 2, false, 2);
+INSERT INTO grocery_item (name, amount, collected, list_id) VALUES ('Käse', 1, false, 2);
+INSERT INTO grocery_item (name, amount, collected, list_id) VALUES ('Müsli', 1, false, 2);
+INSERT INTO grocery_item (name, amount, collected, list_id) VALUES ('Mehl', 1, false, 2);
+INSERT INTO grocery_item (name, amount, collected, list_id) VALUES ('Eier', 10, false, 2);
+INSERT INTO grocery_item (name, amount, collected, list_id) VALUES ('Honig', 1, false, 3);
+INSERT INTO grocery_item (name, amount, collected, list_id) VALUES ('Apfelsaft', 2, false, 3);
+INSERT INTO grocery_item (name, amount, collected, list_id) VALUES ('Zucker', 1, false, 3);
+INSERT INTO grocery_item (name, amount, collected, list_id) VALUES ('Brokkoli', 1, false, 3);
+INSERT INTO grocery_item (name, amount, collected, list_id) VALUES ('Kartoffel', 4, false, 3);
+INSERT INTO grocery_item (name, amount, collected, list_id) VALUES ('Butter', 1, false, 3);
